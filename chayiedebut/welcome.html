@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        .pic-wrap {
+            position: relative;
+            display: inline-block;
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .pic-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            margin-left: 40px;
+        }
+
+    
+        .stamp-btn {
+            position: absolute;
+            top: 56.7%;
+            left: 51.3%;
+            transform: translate(-50%, -50%);
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: clamp(1rem, 2vw, 1.5rem);
+            color: #fff;
+            text-decoration: none;
+            text-align: center;
+            letter-spacing: 0.06em;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            text-shadow:
+                0 0 8px rgba(255,255,255,0.9),
+                0 1px 3px rgba(0,0,0,0.6);
+            transition: transform 0.2s, text-shadow 0.2s;
+            white-space: nowrap;
+            z-index: 10;
+        }
+
+        .stamp-btn:hover {
+            transform: translate(-50%, -50%) scale(1.12);
+            text-shadow:
+                0 0 14px #fff,
+                0 0 6px #e0a0ff,
+                0 1px 3px rgba(0,0,0,0.7);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pic-wrap">
+    
+        <img src="imgs/welcpage.png" alt="You are Invited" onerror="this.src='https://via.placeholder.com/1920x1080'; this.alt='Image not found';">
+        <a href="joinus.html" class="stamp-btn">Open Me!</a>
+    </div>
+
+</body>
+</html>
